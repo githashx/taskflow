@@ -1,0 +1,5 @@
+tasks.json
+tasks.corrupt.json
+*.tmp
+.venv/
+__pycache__/
